@@ -1,7 +1,7 @@
 streamlit
 azure-ai-inference
 azure-search-documents==11.6.0b4
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 langchain-openai
 langchain
 langgraph 
